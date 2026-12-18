@@ -1,5 +1,7 @@
 from fastapi import UploadFile
-from fastapi_mail import ConnectionConfig, FastMail, MessageSchema
+import logging
+import resend
+from dataclasses import dataclass, field
 from starlette.concurrency import run_in_threadpool
 from puremagic import from_stream, PureError
 from dotenv import load_dotenv
@@ -7,19 +9,40 @@ from os import getenv
 from app.model import ContactMail, DemandeMail
 
 load_dotenv()
+logger = logging.getLogger(__name__)
 
-conf = ConnectionConfig(
-    MAIL_USERNAME=getenv("MAIL_USERNAME"),
-    MAIL_PASSWORD=getenv("MAIL_PASSWORD"),
-    MAIL_FROM=getenv("MAIL_FROM"),
-    MAIL_PORT=getenv("MAIL_PORT"),
-    MAIL_SERVER=getenv("MAIL_SERVER"),
-    MAIL_STARTTLS=True,
-    MAIL_SSL_TLS=False,
-    USE_CREDENTIALS=True,
-    VALIDATE_CERTS=True,
-)
-mailer = FastMail(conf)
+
+@dataclass
+class MessageSchema:
+    subject: str
+    recipients: list[str]
+    body: str
+    subtype: str = "plain"
+    attachments: list = field(default_factory=list)
+
+
+class ResendMailer:
+    """Envoi des mails via l'API Resend."""
+
+    async def send_message(self, message: MessageSchema):
+        resend.api_key = getenv("RESEND_API_KEY")
+        params: resend.Emails.SendParams = {
+            "from": getenv("MAIL_FROM"),
+            "to": [r.strip() for r in message.recipients],
+            "subject": message.subject,
+            "text": message.body,
+        }
+        if message.attachments:
+            params["attachments"] = [
+                {"filename": f.filename, "content": list(await f.read())}
+                for f in message.attachments
+            ]
+        # Le SDK est synchrone : on l'exécute dans un threadpool
+        response = await run_in_threadpool(resend.Emails.send, params)
+        logger.info("Email Resend envoyé : %s", response.get("id"))
+
+
+mailer = ResendMailer()
 
 MIME_TYPE_LIST = ["image/jpeg", "image/png", "image/webp", "application/pdf"]
 

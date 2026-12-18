@@ -1,0 +1,16 @@
+[project]
+name = "biobanque-back"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "apscheduler>=3.11.3",
+    "fastapi-mail>=1.6.8",
+    "fastapi[standard]>=0.141.1",
+    "httpx2>=2.13.1",
+    "pandas>=3.0.5",
+    "puremagic>=2.2.0",
+    "pytest>=9.1.1",
+    "pytest-cov>=7.1.0",
+    "python-multipart>=0.0.32",
+    "uvicorn>=0.52.4",
+]

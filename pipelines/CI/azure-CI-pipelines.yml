@@ -1,0 +1,147 @@
+# Node.js with Vue
+# Build a Node.js project that uses Vue.
+# Add steps that analyze code, save build artifacts, deploy, and more:
+# https://docs.microsoft.com/azure/devops/pipelines/languages/javascript
+name: $(BuildDefinitionName)_$(SourceBranchName)_$(date:yyyyMMdd)$(rev:.r)
+
+variables:
+  versionMajeur: '01'
+  versionMineur: '00'
+  versionPatch: '00'
+  versionFull: 'V$(versionMajeur).$(versionMineur).$(versionPatch).$(Build.BuildId)'
+  projectSolution: '**/*.sln'
+  buildPlatform: 'Any CPU'
+  buildConfiguration: 'Release'
+  SONAR_SCANNER_OPTS: -Xmx1536m
+  projectName: 'BioBanque'
+  projectVersion: 'V1.0'
+  npm_config_cache: $(System.DefaultWorkingDirectory)/npm_cache
+
+trigger:
+  batch: true
+  branches:
+    include:
+      - develop
+      - master
+      - release/*
+      - hotfix/*
+
+#mm HH DD MM DW
+#\  \  \  \  \__ Days of week : 0 à  6 (à  partir du dimanche)
+# \  \  \  \____ Months
+#  \  \  \______ Days
+#   \  \________ Hours
+#    \__________ Minutes
+schedules:
+- cron: "00 03 * * *"
+  displayName: Tous les jours à 03h00
+  branches:
+    include:
+        - develop
+  always: true
+- cron: "30 03 * * 0"
+  displayName: Tous les dimanche à 03h30
+  branches:
+    include:
+        - master
+  always: true
+
+pool:
+  name: 'BuildTools'
+
+jobs:
+ - job: SolutionBuild
+   displayName: 'Solution build'
+   steps:
+#################
+# Preparation   #
+#################
+   - task: SonarQubePrepare@8
+     displayName: 'SonarQube : Prepare the SonarQube analysis'
+     inputs:
+       SonarQube: 'Sonarqube Prod'
+       scannerMode: 'CLI'
+       configMode : 'manual'
+       cliProjectName: '$(projectName)'
+       cliProjectKey: '$(projectName)'
+       cliProjectVersion: '$(projectVersion)'
+       cliSources: 'sources'
+       extraProperties: |
+         sonar.exclusions=**/*.min.js,**/angular*,**/kendo*,**/jquery*,**/jqplot/**/*,**/knockout*,**/bootstrap/**/*,**/_references.js,**/npm.js,**/typings/**/*,**/Binaires/**/*,**/*.snk,**/CommonAssemblyInfo.cs,**/Views/Shared/_Layout.cshtml
+         sonar.coverage.exclusions=**/*.js,**/*.ts,**/*.sql,**/BioBanqueBackOffice/tests/**
+         sonar.cs.vscoveragexml.it.reportsPaths="**/*.coveragexml"
+         sonar.cs.vstest.reportsPaths=$(Agent.TempDirectory)/**/*.trx
+         sonar.python.coverage.reportPaths=$(System.DefaultWorkingDirectory)/sources/BioBanqueBackOffice/coverage-python.xml
+#################
+# Build stage   #
+#################
+
+
+###################################################
+# Build Frontend VueJS BioBanqueViteApp project   #
+###################################################
+   - task: NodeTool@0
+     inputs:
+      versionSource: 'spec'
+      versionSpec: '24.x'
+   - task: Npm@1
+     displayName: 'Configurer le repertoire de caching npm BioBanqueViteApp'
+     inputs:
+      Command: custom
+      customCommand: config set cache $(npm_config_cache) --global
+      workingDir: '$(System.DefaultWorkingDirectory)/sources/BioBanqueViteApp '
+      verbose: true
+   - task: Npm@1
+     displayName: 'Installer NPM BioBanqueViteApp'
+     inputs:
+      Command: custom
+      customCommand: install --no-audit
+      workingDir: '$(System.DefaultWorkingDirectory)/Sources/BioBanqueViteApp'
+      verbose: true
+  
+   - script:
+      npm run build
+     displayName: 'Build Vue.js application'
+     workingDirectory: '$(System.DefaultWorkingDirectory)/Sources/BioBanqueViteApp'
+
+   - pwsh: |
+       irm https://astral.sh/uv/install.ps1 | iex
+       Write-Host "##vso[task.prependpath]$env:USERPROFILE\.local\bin"
+     displayName: 'Installer uv'
+
+   - pwsh: |
+       uv sync --locked
+     displayName: 'Installer Python et les dépendances'
+     workingDirectory: '$(System.DefaultWorkingDirectory)/Sources/BioBanqueBackOffice'
+     
+   - pwsh: |
+       uv run python -m pytest --cov=./app --cov-report=term --cov-report=xml:coverage-python.xml
+     displayName: 'Lancement des tests python'
+     workingDirectory: '$(System.DefaultWorkingDirectory)/Sources/BioBanqueBackOffice'
+
+
+
+###################################################
+# Build Backend Fastapi BioBanqueViteApp project   #
+###################################################
+    
+
+
+#################
+# Sonar stage   #
+#################
+#   - task: SonarQubeAnalyze@5
+#     displayName: 'SonarQube : Run Code Analysis'
+#     condition: succeeded()
+#     inputs:
+#       jdkversion: 'JAVA_HOME_17_X64'
+   - task: SonarQubeAnalyze@8
+     inputs:
+      jdkversion: 'JAVA_HOME_21_X64'
+   - task: SonarQubePublish@8
+     displayName: 'SonarQube : Publish Quality Gate Result'
+     enabled: true
+     continueOnError: true
+     inputs:
+      pollingTimeoutSec: '300'
+

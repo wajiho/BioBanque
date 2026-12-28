@@ -1,0 +1,81 @@
+maladie_libelle;informations
+Syndrome Myéloprolifératifs;information 1
+Syndrome Myélodysplasique;information 2
+Leucémie aiguë myéloïde;information 3
+Leucémie aiguë lymphoblastique;information 4
+Myélomes;information 5
+Lymphome Malins;information 6
+Autres hémopathies;information 7
+Tumeurs digestives;information 8
+Tumeurs du péritoine;information 9
+Tumeurs endocrines;information 10
+Tumeurs de l'appareil Urinaire;information 11
+Hémopathie pédiatrique;information 12
+Tumeurs Gynécologiques;information 13
+Mélanomes de l'œil;information 14
+Tumeurs cutanées;information 15
+Tumeurs de la prostate;information 16
+Tumeurs ORL;information 17
+VIH;information 18
+Grippe;information 19
+COVID-19;information 20
+Autres virus respiratoires;information 21
+Hypertension Artérielle;information 22
+Témoins / Contrôles;information 23
+Autres infections;information 24
+"Pathologie thoracique : 
+dont Adénocarcinomes pulmonaires, Carcinomes épidermoïdes, Carcinomes Neuro-endocrines, Tumeurs thymiques, Mésothéliomes. et autres cancers bronchiques 
+et Pathologie pulmonaire non tumorale dont pneumopathie interstitielle";information 25
+"Pathologie pédiatrique :
+dont Tumeurs pédiatriques (lymphomes, sarcomes, ostéosarcomes, néphroblastomes, neuroblastomes, rhabdomyosarcomes…)
+et Pathologie pédiatrique non tumorale (AVBH, MAPK...)";information 26
+"Pathologie digestive :
+dont Tumeurs digestives (estomac, intestin grêle, côlon, rectum), Tumeurs neuro-endocrines digestives ; Tumeurs foie-voies biliaires, Tumeurs pancréas exocrine";information 27
+"Urologie :
+dont Tumeurs appareil génital masculin (testicule, prostate)
+et Appareil urinaire (rein, vessie)";information 28
+Tumeurs cérébrales;information 29
+Adénomes hypophysaires;information 30
+Pathologies neuromusculaires;information 31
+Fœtopathologie;information 32
+Mort subite du nourrisson;information 33
+Pathologie cérébrale neurodégénérative;information 34
+Pathologie osseuse secondaire;information 35
+Maladies trophoblastiques gestationnelles;information 36
+Pathologie cardiaque (dont cohorte transplantation 549 patients);information 37
+Troubles du rythme cardiaque;information 38
+Gynécologie;information 39
+TMA poumon : adénocarcinomes / carcinomes épidermoïdes ;information 40
+TMA poumons sains;information 41
+TMA glioblastomes;information 42
+TMA myocardes non pathologiques;information 43
+TMA muscles non pathologiques;information 44
+Accident vasculaire cérébral;information 45
+Achalasie;information 46
+Cancers pulmonaires;information 47
+Épilepsie;information 48
+Hémoglobinopathies;information 49
+Infarctus du myocarde;information 50
+Insuffisance cardiaque;information 51
+Maladies pulmonaires rares;information 52
+Myasthénies;information 53
+Neuro-optico-myélite aiguë de Devic et des syndromes neurologiques apparentés (NMO/SD);information 54
+Neuropathies dysimmunes;information 55
+Pathologies neuro dégénératives de la motricité (SLA, Parkinson);information 56
+Pathologies neuro pédiatriques;information 57
+Sclérose en plaques;information 58
+Syndrome d'Ehlers-Danlos;information 59
+Syndromes neurologiques paranéoplasiques;information 60
+Témoins;information 61
+Thymomes;information 62
+Troubles neurocognitifs;information 63
+Diabète type 1;information 64
+Retard mental;information 65
+Fœtopathologie et anomalies chromosomiques;information 66
+Maladies métaboliques;information 67
+Pathologies de la matrice extracellulaire;information 68
+Pathologies de l'élastine;information 69
+Maladies neurologiques et neuromusculaires;information 70
+Pathologies dysimmunitaires;information 71
+Cellules souches CD34+ issues de sang de cordon;information 72
+PBMC témoin issus de sang de cordon;information 73

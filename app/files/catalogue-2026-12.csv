@@ -1,0 +1,260 @@
+maladie_libelle;thematique_nom;type_echantillon;nb_echantillons;nb_patients_distincts
+Syndrome Myéloprolifératifs;Hématologie;Culots secs;1611;254
+Syndrome Myéloprolifératifs;Hématologie;DMSO;1611;254
+Syndrome Myéloprolifératifs;Hématologie;Trizol;1611;254
+Syndrome Myéloprolifératifs;Hématologie;Plasma;1611;254
+Syndrome Myélodysplasique;Hématologie;Culots secs;280;118
+Syndrome Myélodysplasique;Hématologie;DMSO;280;118
+Syndrome Myélodysplasique;Hématologie;Trizol;280;118
+Leucémie aiguë myéloïde;Cancérologie;Culots secs;3243;831
+Leucémie aiguë myéloïde;Cancérologie;DMSO;3243;831
+Leucémie aiguë myéloïde;Cancérologie;Trizol;3243;831
+Leucémie aiguë myéloïde;Cancérologie;Plasma;3243;831
+Leucémie aiguë lymphoblastique;Cancérologie;Culots secs;759;152
+Leucémie aiguë lymphoblastique;Cancérologie;DMSO;759;152
+Leucémie aiguë lymphoblastique;Cancérologie;Trizol;759;152
+Leucémie aiguë lymphoblastique;Cancérologie;Plasma;759;152
+Myélomes;Cancérologie;Culots secs;530;358
+Myélomes;Cancérologie;DMSO;530;358
+Myélomes;Cancérologie;Trizol;530;358
+Lymphome Malins;Cancérologie;Tissu;18070;1976
+Lymphome Malins;Cancérologie;Culots secs;18070;1976
+Lymphome Malins;Cancérologie;DMSO;18070;1976
+Lymphome Malins;Cancérologie;Trizol;18070;1976
+Lymphome Malins;Cancérologie;Plasma;18070;1976
+Autres hémopathies;Hématologie;Culots secs;5777;1586
+Autres hémopathies;Hématologie;DMSO;5777;1586
+Autres hémopathies;Hématologie;Plasma;5777;1586
+Tumeurs digestives;Cancérologie;Tissu;10371;1338
+Tumeurs digestives;Cancérologie;Plasma;10371;1338
+Tumeurs digestives;Cancérologie;Serum;10371;1338
+Tumeurs digestives;Cancérologie;Buffy coat;10371;1338
+Tumeurs du péritoine;Cancérologie;Tissu;12086;1316
+Tumeurs du péritoine;Cancérologie;Plasma;12086;1316
+Tumeurs du péritoine;Cancérologie;Serum;12086;1316
+Tumeurs du péritoine;Cancérologie;Buffy coat;12086;1316
+Tumeurs endocrines;Cancérologie;Tissu;3151;1603
+Tumeurs de l'appareil Urinaire;Cancérologie;Tissu;3005;1335
+Hémopathie pédiatrique;Hématologie;Culots secs;1505;400
+Hémopathie pédiatrique;Hématologie;DMSO;1505;400
+Hémopathie pédiatrique;Hématologie;Trizol;1505;400
+Hémopathie pédiatrique;Hématologie;Plasma;1505;400
+Tumeurs Gynécologiques;Cancérologie;Tissu;966;485
+Mélanomes de l'œil;Cancérologie;Tissu;37;28
+Tumeurs cutanées;Cancérologie;Tissu;17045;3678
+Tumeurs cutanées;Cancérologie;DMSO;17045;3678
+Tumeurs cutanées;Cancérologie;Plasma;17045;3678
+Tumeurs cutanées;Cancérologie;Serum;17045;3678
+Tumeurs de la prostate;Cancérologie;Tissu;553;262
+Tumeurs ORL;Cancérologie;Tissu;19;15
+VIH;Infectiologie;Plasma EDTA;4186;1116
+VIH;Infectiologie;Culot cellulaire;3442;1116
+VIH;Infectiologie;PBMC;335;1116
+Grippe;Infectiologie;Plasma EDTA;1251;215
+Grippe;Infectiologie;Plasma citrate;688;215
+Grippe;Infectiologie;Sang total;1016;215
+Grippe;Infectiologie;Serum;1003;215
+Grippe;Infectiologie;Ecouvillon naso-pharyngé;5370;2519
+Grippe;Infectiologie;Aspiration naso-pharyngé;578;215
+Grippe;Infectiologie;Aspiration trachéo-bronchique;415;215
+COVID-19;Infectiologie;Plasma EDTA;2864;2807
+COVID-19;Infectiologie;Plasma héparine;5027;2807
+COVID-19;Infectiologie;Sang total;5440;2807
+COVID-19;Infectiologie;PBMC;40;2807
+COVID-19;Infectiologie;Serum;2809;2807
+COVID-19;Infectiologie;Urine;852;2807
+COVID-19;Infectiologie;Ecouvillon naso-pharyngé;187;2807
+COVID-19;Infectiologie;Aspiration naso-pharyngé;16;2807
+COVID-19;Infectiologie;Aspiration trachéo-bronchique;58;2807
+COVID-19;Infectiologie;Lavage broncho-alvéolaire (LBA);35;2807
+Autres virus respiratoires;Infectiologie;Ecouvillon naso-pharyngé;7595;6620
+Autres virus respiratoires;Infectiologie;Aspiration naso-pharyngé;458;6620
+Autres virus respiratoires;Infectiologie;Aspiration trachéo-bronchique;42;6620
+Autres virus respiratoires;Infectiologie;Lavage broncho-alvéolaire (LBA);368;6620
+Hypertension Artérielle;Cardiologie;Plasma EDTA;2060;760
+Hypertension Artérielle;Cardiologie;Urine;2871;760
+Témoins / Contrôles;Témoins sains;Serum;2046;279
+Témoins / Contrôles;Témoins sains;Ecouvillon naso-pharyngé;1554;279
+Autres infections;Infectiologie;Serum;Sur demande;Sur demande
+Autres infections;Infectiologie;Plasma;Sur demande;Sur demande
+Autres infections;Infectiologie;Sang total;Sur demande;Sur demande
+Autres infections;Infectiologie;Ecouvillon naso-pharyngé;Sur demande;Sur demande
+Autres infections;Infectiologie;Lavage broncho-alvéolaire (LBA);Sur demande;Sur demande
+"Pathologie thoracique : 
+dont Adénocarcinomes pulmonaires, Carcinomes épidermoïdes, Carcinomes Neuro-endocrines, Tumeurs thymiques, Mésothéliomes. et autres cancers bronchiques 
+et Pathologie pulmonaire non tumorale dont pneumopathie interstitielle";Cancérologie / Pneumologie;Tissu congelé;5865;3303
+"Pathologie thoracique : 
+dont Adénocarcinomes pulmonaires, Carcinomes épidermoïdes, Carcinomes Neuro-endocrines, Tumeurs thymiques, Mésothéliomes. et autres cancers bronchiques 
+et Pathologie pulmonaire non tumorale dont pneumopathie interstitielle";Cancérologie / Pneumologie;Tissu fixé;2870;3303
+"Pathologie pédiatrique :
+dont Tumeurs pédiatriques (lymphomes, sarcomes, ostéosarcomes, néphroblastomes, neuroblastomes, rhabdomyosarcomes…)
+et Pathologie pédiatrique non tumorale (AVBH, MAPK...)";Cancérologie / Pédiatrie;Tissu congelé;1752;1455
+"Pathologie pédiatrique :
+dont Tumeurs pédiatriques (lymphomes, sarcomes, ostéosarcomes, néphroblastomes, neuroblastomes, rhabdomyosarcomes…)
+et Pathologie pédiatrique non tumorale (AVBH, MAPK...)";Cancérologie / Pédiatrie;Tissu fixé;1014;1455
+"Pathologie digestive :
+dont Tumeurs digestives (estomac, intestin grêle, côlon, rectum), Tumeurs neuro-endocrines digestives ; Tumeurs foie-voies biliaires, Tumeurs pancréas exocrine";Cancérologie / Pathologies digestives;Tissu congelé;3382;1803
+"Pathologie digestive :
+dont Tumeurs digestives (estomac, intestin grêle, côlon, rectum), Tumeurs neuro-endocrines digestives ; Tumeurs foie-voies biliaires, Tumeurs pancréas exocrine";Cancérologie / Pathologies digestives;Tissu fixé;1495;1803
+"Urologie :
+dont Tumeurs appareil génital masculin (testicule, prostate)
+et Appareil urinaire (rein, vessie)";Cancérologie / Urologie;Tissu congelé;3969;309
+"Urologie :
+dont Tumeurs appareil génital masculin (testicule, prostate)
+et Appareil urinaire (rein, vessie)";Cancérologie / Urologie;Tissu fixé;1686;309
+Tumeurs cérébrales;Cancérologie;Tissu congelé;2171;1230
+Tumeurs cérébrales;Cancérologie;Tissu fixé;267;1230
+Adénomes hypophysaires;Cancérologie;Tissu congelé;434;427
+Adénomes hypophysaires;Cancérologie;Tissu fixé;19;427
+Pathologies neuromusculaires;Maladies neuromusculaires;Tissu congelé;7593;3114
+Fœtopathologie;Foetopathologie;Tissu congelé;1373;812
+Fœtopathologie;Foetopathologie;Tissu fixé;272;812
+Mort subite du nourrisson;Pédiatrie;Tissu congelé;647;140
+Mort subite du nourrisson;Pédiatrie;Tissu fixé;159;140
+Pathologie cérébrale neurodégénérative;Neurologie;Tissu congelé;3558;181
+Pathologie osseuse secondaire;Pathologie osseuse;Tissu congelé;95;87
+Maladies trophoblastiques gestationnelles;Gynécologie;Tissu congelé;98;26
+Maladies trophoblastiques gestationnelles;Gynécologie;Tissu fixé;104;26
+Pathologie cardiaque (dont cohorte transplantation 549 patients);Cardiologie;Tissu congelé;2292;591
+Pathologie cardiaque (dont cohorte transplantation 549 patients);Cardiologie;Tissu fixé;6;591
+Troubles du rythme cardiaque;Cardiologie;Tissu congelé;387;115
+Troubles du rythme cardiaque;Cardiologie;Tissu fixé;79;115
+Gynécologie;Gynécologie;Tissu congelé;87;128
+Gynécologie;Gynécologie;Tissu fixé;82;128
+TMA poumon : adénocarcinomes / carcinomes épidermoïdes ;Cancérologie;Tissu fixé : bloc TMA;A la demande;A la demande
+TMA poumons sains;Pneumologie;Tissu fixé : bloc TMA;A la demande;A la demande
+TMA glioblastomes;Cancérologie;Tissu fixé : bloc TMA;A la demande;A la demande
+TMA myocardes non pathologiques;Infectiologie;Tissu fixé : bloc TMA;A la demande;A la demande
+TMA muscles non pathologiques;Maladies neuromusculaires;Tissu fixé : bloc TMA;A la demande;A la demande
+Accident vasculaire cérébral;Neurologie;Serum;4475;530
+Accident vasculaire cérébral;Neurologie;Plasma;4207;530
+Accident vasculaire cérébral;Neurologie;PBMC;248;530
+Accident vasculaire cérébral;Neurologie;ADN;500;530
+Achalasie;Cardiologie;Serum;369;102
+Achalasie;Cardiologie;Plasma;519;102
+Achalasie;Cardiologie;ADN;239;102
+Adénomes hypophysaires;Cancérologie;LCR;141;871
+Adénomes hypophysaires;Cancérologie;Tissu congelé;1296;871
+Cancers pulmonaires;Cancérologie;Serum;570;63
+Cancers pulmonaires;Cancérologie;Plasma;321;63
+Cancers pulmonaires;Cancérologie;ADN;248;63
+Épilepsie;Neurologie;Serum;463;171
+Épilepsie;Neurologie;Plasma;20;171
+Épilepsie;Neurologie;LCR;25;171
+Épilepsie;Neurologie;Tissu congelé;1322;171
+Épilepsie;Neurologie;PBMC;315;171
+Épilepsie;Neurologie;ADN;2;171
+Hémoglobinopathies;Hématologie;Serum;558;276
+Hémoglobinopathies;Hématologie;Plasma;798;276
+Infarctus du myocarde;Cardiologie;Serum;10390;705
+Infarctus du myocarde;Cardiologie;Plasma;9891;705
+Infarctus du myocarde;Cardiologie;PBMC;103;705
+Infarctus du myocarde;Cardiologie;ADN;3446;705
+Insuffisance cardiaque;Cardiologie;Serum;1945;149
+Insuffisance cardiaque;Cardiologie;Plasma;1338;149
+Insuffisance cardiaque;Cardiologie;ADN;594;149
+Maladies pulmonaires rares;Pneumologie;Serum;2000;469
+Maladies pulmonaires rares;Pneumologie;Plasma;954;469
+Maladies pulmonaires rares;Pneumologie;ADN;359;469
+Maladies trophoblastiques gestationnelles;Gynécologie;Serum;85;26
+Maladies trophoblastiques gestationnelles;Gynécologie;Plasma;171;26
+Maladies trophoblastiques gestationnelles;Gynécologie;Tissu congelé;156;26
+Maladies trophoblastiques gestationnelles;Gynécologie;PBMC;4;26
+Maladies trophoblastiques gestationnelles;Gynécologie;ADN;62;26
+Maladies trophoblastiques gestationnelles;Gynécologie;ARN;40;26
+Maladies trophoblastiques gestationnelles;Gynécologie;Urine;266;26
+Myasthénies;Maladies neuromusculaires;Serum;630;161
+Myasthénies;Maladies neuromusculaires;Plasma;7;161
+Myasthénies;Maladies neuromusculaires;LCR;10;161
+Myasthénies;Maladies neuromusculaires;PBMC;354;161
+Neuro-optico-myélite aiguë de Devic et des syndromes neurologiques apparentés (NMO/SD);Neurologie;Serum;5340;891
+Neuro-optico-myélite aiguë de Devic et des syndromes neurologiques apparentés (NMO/SD);Neurologie;Plasma;1895;891
+Neuro-optico-myélite aiguë de Devic et des syndromes neurologiques apparentés (NMO/SD);Neurologie;LCR;289;891
+Neuro-optico-myélite aiguë de Devic et des syndromes neurologiques apparentés (NMO/SD);Neurologie;PBMC;933;891
+Neuro-optico-myélite aiguë de Devic et des syndromes neurologiques apparentés (NMO/SD);Neurologie;ADN;607;891
+Neuro-optico-myélite aiguë de Devic et des syndromes neurologiques apparentés (NMO/SD);Neurologie;Plasmaphérèse;15;891
+Neuropathies dysimmunes;Neurologie;Serum;456;134
+Neuropathies dysimmunes;Neurologie;Plasma;143;134
+Neuropathies dysimmunes;Neurologie;LCR;189;134
+Neuropathies dysimmunes;Neurologie;PBMC;179;134
+Pathologies neuro dégénératives de la motricité (SLA, Parkinson);Neurologie;Serum;546;168
+Pathologies neuro dégénératives de la motricité (SLA, Parkinson);Neurologie;Plasma;6;168
+Pathologies neuro dégénératives de la motricité (SLA, Parkinson);Neurologie;LCR;945;168
+Pathologies neuro dégénératives de la motricité (SLA, Parkinson);Neurologie;PBMC;316;168
+Pathologies neuro pédiatriques;Neurologie / Pédiatrie;Serum;485;180
+Pathologies neuro pédiatriques;Neurologie / Pédiatrie;Plasma;35;180
+Pathologies neuro pédiatriques;Neurologie / Pédiatrie;LCR;466;180
+Pathologies neuro pédiatriques;Neurologie / Pédiatrie;PBMC;210;180
+Sclérose en plaques;Neurologie;Serum;18549;1634
+Sclérose en plaques;Neurologie;Plasma;489;1634
+Sclérose en plaques;Neurologie;LCR;3060;1634
+Sclérose en plaques;Neurologie;PBMC;5703;1634
+Sclérose en plaques;Neurologie;ADN;170;1634
+Sclérose en plaques;Neurologie;ARN;58;1634
+Sclérose en plaques;Neurologie;Urine;270;1634
+Syndrome d'Ehlers-Danlos;Maladies du tissu conjonctif;ADN;23;23
+Syndromes neurologiques paranéoplasiques;Neurologie;Serum;16286;4131
+Syndromes neurologiques paranéoplasiques;Neurologie;Plasma;2417;4131
+Syndromes neurologiques paranéoplasiques;Neurologie;LCR;8238;4131
+Syndromes neurologiques paranéoplasiques;Neurologie;PBMC;2105;4131
+Syndromes neurologiques paranéoplasiques;Neurologie;ADN;7330;4131
+Syndromes neurologiques paranéoplasiques;Neurologie;Plasmaphérèse;10;4131
+Témoins;Témoins sains;Serum;316;161
+Témoins;Témoins sains;Plasma;731;161
+Témoins;Témoins sains;PBMC;178;161
+Témoins;Témoins sains;ADN;85;161
+Thymomes;Cancérologie;Serum;205;20
+Thymomes;Cancérologie;Plasma;118;20
+Troubles neurocognitifs;Neurologie;Serum;9730;3495
+Troubles neurocognitifs;Neurologie;Plasma;11179;3495
+Troubles neurocognitifs;Neurologie;LCR;4384;3495
+Troubles neurocognitifs;Neurologie;PBMC;755;3495
+Troubles neurocognitifs;Neurologie;ADN;3565;3495
+Tumeurs cérébrales;Cancérologie;Serum;2071;4387
+Tumeurs cérébrales;Cancérologie;Plasma;2696;4387
+Tumeurs cérébrales;Cancérologie;LCR;2639;4387
+Tumeurs cérébrales;Cancérologie;Tissu congelé;12799;4387
+Tumeurs cérébrales;Cancérologie;PBMC;228;4387
+Tumeurs cérébrales;Cancérologie;ADN;1317;4387
+Tumeurs cérébrales;Cancérologie;ARN;110;4387
+Diabète type 1;Maladies endocriniennes et métaboliques;Lignées lymphoblastoïdes;1022;734
+Diabète type 1;Maladies endocriniennes et métaboliques;ADN;1022;734
+Retard mental;Neurologie;Fibroblastes;600;150
+Retard mental;Neurologie;Lignées lymphoblastoïdes;600;150
+Retard mental;Neurologie;ADN;600;150
+Fœtopathologie et anomalies chromosomiques;Foetopathologie;Plasma;24570;9828
+Fœtopathologie et anomalies chromosomiques;Foetopathologie;Serum;24570;9828
+Fœtopathologie et anomalies chromosomiques;Foetopathologie;Liquide amniotique;24570;9828
+Fœtopathologie et anomalies chromosomiques;Foetopathologie;Fibroblastes;24570;9828
+Fœtopathologie et anomalies chromosomiques;Foetopathologie;Amniocytes;24570;9828
+Fœtopathologie et anomalies chromosomiques;Foetopathologie;Trophoblastes;24570;9828
+Fœtopathologie et anomalies chromosomiques;Foetopathologie;ADN;24570;9828
+Maladies métaboliques;Maladies métaboliques;Tissu congelé;21980;8792
+Maladies métaboliques;Maladies métaboliques;Fibroblastes;21980;8792
+Maladies métaboliques;Maladies métaboliques;Myoblastes;21980;8792
+Maladies métaboliques;Maladies métaboliques;Amniocytes;21980;8792
+Maladies métaboliques;Maladies métaboliques;Trophoblastes;21980;8792
+Maladies métaboliques;Maladies métaboliques;Lignées lymphoblastoïdes;21980;8792
+Maladies métaboliques;Maladies métaboliques;ADN;21980;8792
+Pathologies de la matrice extracellulaire;Pathologies de la matrice extracellulaire;Tissu congelé;4259;1064
+Pathologies de la matrice extracellulaire;Pathologies de la matrice extracellulaire;Fibroblastes;4259;1064
+Pathologies de la matrice extracellulaire;Pathologies de la matrice extracellulaire;Myoblastes;4259;1064
+Pathologies de la matrice extracellulaire;Pathologies de la matrice extracellulaire;ADN;4259;1064
+Pathologies de l'élastine;Maladies du tissu conjonctif;Tissu congelé;206;51
+Pathologies de l'élastine;Maladies du tissu conjonctif;Fibroblastes;206;51
+Pathologies de l'élastine;Maladies du tissu conjonctif;ADN;206;51
+Maladies neurologiques et neuromusculaires;Neurologie / Maladies neuromusculaires;Tissu congelé;11693;1948
+Maladies neurologiques et neuromusculaires;Neurologie / Maladies neuromusculaires;Fibroblastes;11693;1948
+Maladies neurologiques et neuromusculaires;Neurologie / Maladies neuromusculaires;Myoblastes;11693;1948
+Maladies neurologiques et neuromusculaires;Neurologie / Maladies neuromusculaires;ADN;11693;1948
+Tumeurs cérébrales;Cancérologie;Autres cellules;335;275
+Tumeurs cérébrales;Cancérologie;ADN;335;275
+Pathologies dysimmunitaires;Immunologie;Plasma;6923;1384
+Pathologies dysimmunitaires;Immunologie;Serum;6923;1384
+Pathologies dysimmunitaires;Immunologie;Liquide amniotique;6923;1384
+Pathologies dysimmunitaires;Immunologie;Fibroblastes;6923;1384
+Pathologies dysimmunitaires;Immunologie;Lignées lymphoblastoïdes;6923;1384
+Pathologies dysimmunitaires;Immunologie;PBMC;6923;1384
+Pathologies dysimmunitaires;Immunologie;ADN;6923;1384
+Cellules souches CD34+ issues de sang de cordon;Témoins sains;CD34+;468;468
+PBMC témoin issus de sang de cordon;Témoins sains;PBMC;129;129

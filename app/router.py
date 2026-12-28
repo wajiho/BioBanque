@@ -1,11 +1,11 @@
 from fastapi import APIRouter, HTTPException, Request, File
-from fastapi_mail import MessageSchema
 from typing import Annotated, List
 from dotenv import load_dotenv
 from os import getenv
 from app.model import MaladieAll, Maladie, ContactMail, DemandeMail
 from app.mailer import (
     mailer,
+    MessageSchema,
     get_body_contact,
     get_body_demande,
     MIME_TYPE_LIST,

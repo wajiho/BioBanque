@@ -75,11 +75,11 @@ Hypertension Artérielle;Cardiologie;Plasma EDTA;2060;760
 Hypertension Artérielle;Cardiologie;Urine;2871;760
 Témoins / Contrôles;Témoins sains;Serum;2046;279
 Témoins / Contrôles;Témoins sains;Ecouvillon naso-pharyngé;1554;279
-Autres infections;Infectiologie;Serum;Sur demande;Sur demande
-Autres infections;Infectiologie;Plasma;Sur demande;Sur demande
-Autres infections;Infectiologie;Sang total;Sur demande;Sur demande
-Autres infections;Infectiologie;Ecouvillon naso-pharyngé;Sur demande;Sur demande
-Autres infections;Infectiologie;Lavage broncho-alvéolaire (LBA);Sur demande;Sur demande
+Autres infections;Infectiologie;Serum;77;777
+Autres infections;Infectiologie;Plasma;77;777
+Autres infections;Infectiologie;Sang total;77;777
+Autres infections;Infectiologie;Ecouvillon naso-pharyngé;77;777
+Autres infections;Infectiologie;Lavage broncho-alvéolaire (LBA);77;777
 "Pathologie thoracique : 
 dont Adénocarcinomes pulmonaires, Carcinomes épidermoïdes, Carcinomes Neuro-endocrines, Tumeurs thymiques, Mésothéliomes. et autres cancers bronchiques 
 et Pathologie pulmonaire non tumorale dont pneumopathie interstitielle";Cancérologie / Pneumologie;Tissu congelé;5865;3303

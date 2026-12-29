@@ -102,9 +102,7 @@ et Appareil urinaire (rein, vessie)";Cancérologie / Urologie;Tissu congelé;396
 "Urologie :
 dont Tumeurs appareil génital masculin (testicule, prostate)
 et Appareil urinaire (rein, vessie)";Cancérologie / Urologie;Tissu fixé;1686;309
-Tumeurs cérébrales;Cancérologie;Tissu congelé;2171;1230
 Tumeurs cérébrales;Cancérologie;Tissu fixé;267;1230
-Adénomes hypophysaires;Cancérologie;Tissu congelé;434;427
 Adénomes hypophysaires;Cancérologie;Tissu fixé;19;427
 Pathologies neuromusculaires;Maladies neuromusculaires;Tissu congelé;7593;3114
 Fœtopathologie;Foetopathologie;Tissu congelé;1373;812
@@ -113,7 +111,6 @@ Mort subite du nourrisson;Pédiatrie;Tissu congelé;647;140
 Mort subite du nourrisson;Pédiatrie;Tissu fixé;159;140
 Pathologie cérébrale neurodégénérative;Neurologie;Tissu congelé;3558;181
 Pathologie osseuse secondaire;Pathologie osseuse;Tissu congelé;95;87
-Maladies trophoblastiques gestationnelles;Gynécologie;Tissu congelé;98;26
 Maladies trophoblastiques gestationnelles;Gynécologie;Tissu fixé;104;26
 Pathologie cardiaque (dont cohorte transplantation 549 patients);Cardiologie;Tissu congelé;2292;591
 Pathologie cardiaque (dont cohorte transplantation 549 patients);Cardiologie;Tissu fixé;6;591
@@ -215,7 +212,6 @@ Tumeurs cérébrales;Cancérologie;Plasma;2696;4387
 Tumeurs cérébrales;Cancérologie;LCR;2639;4387
 Tumeurs cérébrales;Cancérologie;Tissu congelé;12799;4387
 Tumeurs cérébrales;Cancérologie;PBMC;228;4387
-Tumeurs cérébrales;Cancérologie;ADN;1317;4387
 Tumeurs cérébrales;Cancérologie;ARN;110;4387
 Diabète type 1;Maladies endocriniennes et métaboliques;Lignées lymphoblastoïdes;1022;734
 Diabète type 1;Maladies endocriniennes et métaboliques;ADN;1022;734

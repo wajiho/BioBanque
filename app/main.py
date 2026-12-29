@@ -6,7 +6,7 @@ from zoneinfo import ZoneInfo
 from dotenv import load_dotenv
 from os import getenv
 from app.router import main_router
-from app.startup_functions import all_startup_functions
+from app.startup_functions import all_startup_functions, seed_csv_files
 
 load_dotenv()
 ORIGINS = [getenv("ORIGINS")]
@@ -17,6 +17,7 @@ scheduler = AsyncIOScheduler(timezone=ZoneInfo("Europe/Paris"))
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     # Avant de lancer l'application :
+    seed_csv_files()
     await all_startup_functions(app)
     # Charge les données des fichiers csv le premier de chaque mois à 3h du matin
     scheduler.add_job(

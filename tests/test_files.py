@@ -5,6 +5,7 @@ from app.startup_functions import (
     load_all_csv,
     function_all_maladie,
     function_maladie_simple,
+    seed_csv_files,
 )
 import pytest
 
@@ -13,6 +14,20 @@ class TestFiles:
     app = FastAPI()
     succes_path = "./tests/files/success"
     fail_path = "./tests/files/fail"
+
+    def test_seed_csv_files_empty_folder(self, monkeypatch, tmp_path):
+        monkeypatch.setenv("FILE_PATH", str(tmp_path))
+        seed_csv_files()
+        assert {f.name for f in tmp_path.iterdir()} == {
+            f.name for f in Path("./app/files").glob("*.csv")
+        }
+
+    def test_seed_csv_files_keeps_existing_files(self, monkeypatch, tmp_path):
+        (tmp_path / "maladie.csv").write_text("existant")
+        monkeypatch.setenv("FILE_PATH", str(tmp_path))
+        seed_csv_files()
+        assert [f.name for f in tmp_path.iterdir()] == ["maladie.csv"]
+        assert (tmp_path / "maladie.csv").read_text() == "existant"
 
     def test_load_all_csv_normal(self, monkeypatch):
         monkeypatch.setenv("FILE_PATH", self.succes_path)

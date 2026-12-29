@@ -2,11 +2,33 @@ from fastapi import FastAPI
 from pandas import read_csv
 from pathlib import Path
 from re import fullmatch
+from shutil import copyfile
 from dotenv import load_dotenv
 from os import getenv
 from app.model import CSVCatalogue, CSVMaladie
 from app.mailer import maintenance_email
 from traceback import format_exc
+
+
+DEFAULT_FILES = Path(__file__).parent / "files"
+
+
+def seed_csv_files():
+    """
+    Copie les fichiers CSV du dépôt dans FILE_PATH si ce dossier ne contient aucun CSV
+    (premier démarrage sur un volume vide). Les fichiers existants ne sont jamais écrasés.
+    """
+    load_dotenv()
+    FILE_PATH = getenv("FILE_PATH")
+    if not FILE_PATH:
+        return
+
+    target = Path(FILE_PATH)
+    if not target.is_dir() or any(target.glob("*.csv")):
+        return
+
+    for source in DEFAULT_FILES.glob("*.csv"):
+        copyfile(source, target / source.name)
 
 
 async def all_startup_functions(app: FastAPI):
